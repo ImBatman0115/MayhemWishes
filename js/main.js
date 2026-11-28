@@ -21,7 +21,7 @@ function saveFamilyData() {
     }
   };
 
-  putReq.open("PUT", "https://api.jsonbin.io/v3/b/6b089db43957a11c13b51d2b/latest?meta=false", true);
+  putReq.open("PUT", "https://api.jsonbin.io/v3/b/6b089db43957a11c13b51d2b", true);
   putReq.setRequestHeader("Content-Type", "application/json");
   putReq.setRequestHeader("X-Master-Key", '$2a$10$JNdkBhvAYyuzv1ByZvLuyODWqm3ErmPO.oUJhCG4EMMHwzrYZeP3K');
   putReq.send(JSON.stringify(familyJson));
