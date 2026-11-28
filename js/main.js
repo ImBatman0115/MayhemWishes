@@ -91,6 +91,7 @@ form.addEventListener('submit', (event) =>{
   }
 
   familyJson.FamilyMembers[currentPage].push(newItem);
-input.value = "";
+
 saveFamilyData();
+input.value = "";
 })
