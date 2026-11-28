@@ -130,7 +130,7 @@ form div input {
     padding: .5rem;
 }
 
-form div button{
+form div button, li button{
     padding: 1rem;
     margin: 1rem;
     font-size: 1.5rem;
