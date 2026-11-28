@@ -154,6 +154,15 @@ form div{
     margin: 0rem !important;
 }
 
+li button {
+    background-color: #C13D42;
+}
+
+li button:hover {
+    background-color: #D2686B;
+    cursor: pointer;
+}
+
 @media (min-width: 620px) {
     h1 {
     font-size: 6rem;
