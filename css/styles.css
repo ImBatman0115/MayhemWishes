@@ -156,6 +156,8 @@ form div{
 
 li button {
     background-color: #C13D42;
+    font-size: 1rem;
+    border-radius: 100%;
 }
 
 li button:hover {
