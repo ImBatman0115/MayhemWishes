@@ -159,6 +159,11 @@ li button {
     font-size: 1rem;
 }
 
+li button svg {
+    max-width: 100%;
+    fill: #F5FBFF;
+}
+
 li button:hover {
     background-color: #D2686B;
     cursor: pointer;
